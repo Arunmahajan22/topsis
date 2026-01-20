@@ -32,6 +32,8 @@ The TOPSIS implementation is available as a Python package on PyPI.
 
 PyPI Package Name:
 Topsis-ArunMahajan-102303346
+<img width="1464" height="85" alt="Screenshot 2026-01-20 174747" src="https://github.com/user-attachments/assets/b5128047-6ef5-47c0-a1c3-ffcf61d2e149" />
+
 
 Installation Command:
 
